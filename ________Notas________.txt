@@ -1,0 +1,19 @@
+Integrantes del equipo:
+Mariana Corona Aldana | 222834274
+Jimena García Orozco | 219552683
+Patricio Emiliano Morales Diaz | 222834126
+Luis Angel Renteria Jimenez | 219516032
+
+Notas:
+1. La cinematica directa se encuentra al momento de la planificacion
+   de trayectorias y se mostrará la trayectoria deseada en pantalla.
+
+2. Primero correr el archivo GeneracionDeTrayectoria.m en matlab.
+
+3. Una vez ejecutado el archivo, abrimos Simulacion_Control_Colision.slx
+   para mostrar el simulink y ejecutamos.
+
+4. Para comprobar que la simulacion funciona, se creo el archivo
+   GeneracionDeTraycetoriaConChoque para notar que sucede si efectivamente
+   existe una colision en la trayectoria, que de igual forma, se tendrá que
+   ejecutar previamente antes de iniciar la simulacion.
